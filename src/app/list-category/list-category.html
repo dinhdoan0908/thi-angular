@@ -1,0 +1,36 @@
+<h1>Danh sách danh mục</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">id</th>
+      <th scope="col">name</th>
+
+      <th scope="col">note</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    @for (category of category; track category.id) {
+    <tr>
+      <th scope="row">{{category.id}}</th>
+      <td>{{category.name}}</td>
+
+      <td>{{category.note}}</td>
+
+      <td>
+        <button (click)="onDelete(category.id)" class="btn btn-danger">Delete</button>
+        <!-- <button class="btn btn-info">
+          <a [routerLink]="['event/edit',event.id]"> Edit</a>
+        </button> -->
+        <button class="btn btn-info">
+          <a [routerLink]="['/category/edit', category.id]" style="color:white;text-decoration:none;">Edit</a>
+        </button>
+
+      </td>
+    </tr>
+    }@empty {
+    <li>There are no events.</li>
+    }
+
+  </tbody>
+</table>

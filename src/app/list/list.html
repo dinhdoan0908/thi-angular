@@ -1,0 +1,39 @@
+<h1>Danh sách product</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">id</th>
+      <th scope="col">name</th>
+      <th scope="col">price</th>
+
+      <th scope="col">note</th>
+      <th scope="col">Thương hiệu</th>
+
+    </tr>
+  </thead>
+  <tbody>
+    @for (event of events; track event.id) {
+    <tr>
+      <th scope="row">{{event.id}}</th>
+      <td>{{event.name}}</td>
+      <td>{{event.price}}</td>
+      <td>{{event.note}}</td>
+      <td>{{event.brand}}</td>
+
+      <td>
+        <button (click)="onDelete(event.id)" class="btn btn-danger">Delete</button>
+        <!-- <button class="btn btn-info">
+          <a [routerLink]="['event/edit',event.id]"> Edit</a>
+        </button> -->
+        <button class="btn btn-info">
+          <a [routerLink]="['/event/edit', event.id]" style="color:white;text-decoration:none;">Edit</a>
+        </button>
+
+      </td>
+    </tr>
+    }@empty {
+    <li>There are no events.</li>
+    }
+
+  </tbody>
+</table>

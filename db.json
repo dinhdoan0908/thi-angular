@@ -1,0 +1,78 @@
+{
+  "event": [
+    {
+      "id": 1,
+      "name": "Laptop Dell XPS 13",
+      "type": "electronics",
+      "brand": "Dell",
+      "note": "Laptop mỏng nhẹ, màn hình 13 inch, CPU Intel Core i7.",
+      "price": 28990000
+    },
+    {
+      "id": 2,
+      "name": "iPhone 15 Pro",
+      "type": "electronics",
+      "brand": "Apple",
+      "note": "Điện thoại cao cấp với chip A17 Pro, camera tiên tiến.",
+      "price": 32990000
+    },
+    {
+      "name": "Tai nghe Sony WH-1000XM5 update",
+      "price": 8990000,
+      "note": "Tai nghe chống ồn hàng đầu, pin 30 giờ.",
+      "brand": "Dell",
+      "id": 3
+    },
+    {
+      "name": "Tai nghe Sony WH-1000XM5 update",
+      "price": 8990000,
+      "brand": "Dell",
+      "note": "Tai nghe chống ồn hàng đầu, pin 30 giờ.",
+      "id": 4
+    }
+  ],
+  "category": [
+    {
+      "name": "danh muc 1",
+      "note": "Hands-on sessions to learn new skills.",
+      "id": 1
+    },
+    {
+      "name": "muc danh 2",
+      "note": "Expert talks on various topics.",
+      "id": 2
+    },
+    {
+      "name": "danh muc 3",
+      "note": "Expert talks on various topics.",
+      "id": 3
+    },
+    {
+      "name": "danh muc 4",
+      "note": "Expert talks on various topics.",
+      "id": 4
+    },
+    {
+      "name": "danh muc 5",
+      "note": "Expert talks on various topics.",
+      "id": 5
+    }
+  ],
+  "users": [
+    {
+      "email": "dinhdoan0908@gmail.com",
+      "password": "$2a$10$F9wGxTBgKOdkPeXmyMEMSeTtlYcBAmWNZKnEJ3k4QGi6jfH7Qa2NW",
+      "id": 1
+    },
+    {
+      "email": "jane@example.com",
+      "password": "$2a$10$1VhhdvkpbN6N50Wp2xJydesIhedaHen.znvhwWGEphiclFHW6VcyS",
+      "id": 2
+    },
+    {
+      "email": "abcd@gmail.com",
+      "password": "$2a$10$n5GV6kZcAmLsEmSRIBbamu1xNvZI8N/vQqqTw8l2vw6hNK8BJqmsu",
+      "id": 3
+    }
+  ]
+}

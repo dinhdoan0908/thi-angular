@@ -1,0 +1,46 @@
+<P>Add</P>
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">name</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+      formControlName="name">
+    @if (name?.invalid && name?.touched &&
+    name?.hasError('required')) {
+    <div>name is required.</div>
+    }
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">price</label>
+    <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+      formControlName="price">
+    @if (price?.invalid && price?.touched &&
+    price?.hasError('required')) {
+    <div>price is required.</div>
+    }
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">note</label>
+    <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" formControlName="note">
+    @if (note?.invalid && note?.touched &&
+    note?.hasError('required')) {
+    <div>note is required.</div>
+    }
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Thương hiệu</label>
+    <select class="form-select" aria-label="Default select example" formControlName="brand">
+
+      <option value="Dell">Dell</option>
+      <option value="	Apple ">Apple</option>
+      <option value="Sony">Sony</option>
+      @if (brand?.invalid && brand?.touched &&
+      brand?.hasError('required')) {
+      <div>brand is required.</div>
+      }
+    </select>
+  </div>
+
+
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>

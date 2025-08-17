@@ -1,0 +1,24 @@
+<P>Update</P>
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">name</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+      formControlName="name">
+    @if (name?.invalid && name?.touched &&
+    name?.hasError('required')) {
+    <div>name is required.</div>
+    }
+  </div>
+
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">note</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+      formControlName="note">
+    @if (note?.invalid && note?.touched &&
+    note?.hasError('required')) {
+    <div>note is required.</div>
+    }
+  </div>
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
